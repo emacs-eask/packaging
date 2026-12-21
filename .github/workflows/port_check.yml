@@ -23,7 +23,7 @@ jobs:
     runs-on: macos-latest
     steps:
     - name: Install MacPorts
-      uses: melusina-org/setup-macports@v1.1.6
+      uses: melusina-org/setup-macports@v1.1.8
 
     - uses: actions/checkout@v7
       with:
